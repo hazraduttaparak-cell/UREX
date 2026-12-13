@@ -1,0 +1,7 @@
+numpy>=1.23
+scipy>=1.9
+pandas>=1.5
+tifffile>=2022.8
+matplotlib>=3.6
+scikit-image>=0.20
+readlif>=0.6
